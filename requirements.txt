@@ -1,0 +1,6 @@
+# requests is pinned to a patched release (2.25.1 had known CVEs).
+fastapi
+uvicorn
+httpx
+pytest
+requests==2.32.4
